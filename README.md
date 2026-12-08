@@ -62,21 +62,6 @@ I extracted this library from my following Indie apps (rate them with 5 stars to
   </tr>
   <tr>
     <td>
-      <a href="https://apps.apple.com/app/apple-store/id6502914189?pt=549314&ct=github.com&mt=8">
-        <img src="https://raw.githubusercontent.com/FlineDev/HandySwift/main/Images/Apps/FreemiumKit.webp" width="64" />
-      </a>
-    </td>
-    <td>
-      <a href="https://apps.apple.com/app/apple-store/id6502914189?pt=549314&ct=github.com&mt=8">
-        <strong>FreemiumKit: In-App Purchases</strong>
-      </a>
-      <br />
-      Simple In-App Purchases and Subscriptions for Apple Platforms: Automation, Paywalls, A/B Testing, Live Notifications, PPP, and more.
-    </td>
-    <td>iPhone, iPad, Mac, Vision</td>
-  </tr>
-  <tr>
-    <td>
       <a href="https://apps.apple.com/app/apple-store/id6472669260?pt=549314&ct=github.com&mt=8">
         <img src="https://raw.githubusercontent.com/FlineDev/HandySwift/main/Images/Apps/CrossCraft.webp" width="64" />
       </a>
